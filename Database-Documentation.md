@@ -17,7 +17,7 @@ set_number | integer | Any numeric value | | The number identifying the set. Som
 card_number | smallint | Any numeric value | [NN] | The card's number within the set
 set_side | boolean, NULL | true, false, NULL | [NN] | Whether the card is affiliated with the Weiß [0] or Schwartz [1] side of the game. Note that some cards are associated with both [NULL] sides (e.g. BWC2016/WS01EN, Cheering Shiyoko).
 card_rarity | smallint | C, U, R, RR, RRR, SR, SP, PR, TD | [NN] | The rarity of a card
-card_type | boolean, NULL | true, false, NULL | | Denotes the card's type. <br>[NULL] Character<br>[0] Event<br>[1] Climax
+card_type | boolean, NULL | true, false, NULL | | Denotes the card's type. <br><ul><li>[NULL] Character</li><li>[0] Event</li><li>[1] Climax</li></ul>
 card_color | smallint | 0, 1, 2, 3, 4 | [NN] | Denotes the card's color type <br><ul><li>[0] Red</li><li>[1] Blue</li><li>[2] Green</li><li>[3] Yellow</li><li>[4] Purple</li></ul>
 card_trigger | smallint | Any number, NULL | | Denotes the trigger icon on the card. <br><ul><li>[`NULL`] None</li><li>[0] Soul</li><li>[1] Return (Wind)</li><li>[2] Pool (Bag)</li><li>[3] Comeback (Door)</li><li>[4] Draw (Book)</li><li>[5] Shot (Burn)</li><li>[6] Treasure (Bar)</li><li>[7] Gate</li><li>[8] Standby</li><ul>
 card_flavor | varchar | Any string | | A short excerpt, usually describing the card's illustration
