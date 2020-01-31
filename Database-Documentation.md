@@ -11,17 +11,17 @@ Column | Data Type | Valid Values | Constraints | Description
 --- | --- | --- | --- | ---
 card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised of the set (X), Side (S), set number, and card number. Also known officially as the "Collection ID"
 en_name | varchar | Any string | [NN] | The English name for the card
-jp_name | varchar CHARACTER SET utf8 | Any UTF-8 string | | The Japanese name for the card (if available as stated in section 2.1.1.3 of the comprehensive rules)
+jp_name | varchar CHARACTER SET utf8 | Any UTF-8 string | | The Japanese name for the card, if available (Section 2.1.1.3 of the comprehensive rules)
 card_set | varchar | Any string | [NN] | An alphanumeric string identifying the set
-set_number | integer | Any numeric value | [NN] | The number identifying the set. Some cards do not have a set number, but for those that do, it's found immediately after the side identifier
+set_number | integer | Any numeric value | | The number identifying the set. Some cards do not have a set number, but for those that do, it's found immediately after the side identifier
 card_number | smallint | Any numeric value | [NN] | The card's number within the set
-set_side | boolean, NULL | true, false, NULL | [NN] | Whether the card is affliated with the Weiß [0] or Schwartz [1] side of the game. Note that some cards are associated with both [NULL] sides (e.g. BWC2016/WS01EN, Cheering Shiyoko).
+set_side | boolean, NULL | true, false, NULL | [NN] | Whether the card is affiliated with the Weiß [0] or Schwartz [1] side of the game. Note that some cards are associated with both [NULL] sides (e.g. BWC2016/WS01EN, Cheering Shiyoko).
 card_rarity | smallint | C, U, R, RR, RRR, SR, SP, PR, TD | [NN] | The rarity of a card
-card_type | boolean, NULL | true, false, NULL | | Denotes the card's type. Character [NULL], Event [0], Climax [1]
-card_color | smallint | 0, 1, 2, 3, 4 | [NN] | Red [0], Blue [1], Green [2], Yellow [3], Purple [4]
-card_trigger | smallint | None, Soul, Return (Wind), Pool (Bag), Comeback (Door), Draw (Book), Shot (Burn), Treasure (Bar), Gate, Standby | | Denotes the type of trigger shown on the card. None is denoted with NULL.
-card_flavorText | varchar | Any string | | A short exerpt, usually describing the card's illustration
-card_abilityText | varchar | Any string | [NN] | The valid moves the card can perform
+card_type | boolean, NULL | true, false, NULL | | Denotes the card's type. <br>[NULL] Character<br>[0] Event<br>[1] Climax
+card_color | smallint | 0, 1, 2, 3, 4 | [NN] | Denotes the card's color type <br><ul><li>[0] Red</li><li>[1] Blue</li><li>[2] Green</li><li>[3] Yellow</li><li>[4] Purple</li></ul>
+card_trigger | smallint | Any number, NULL | | Denotes the trigger icon on the card. <br><ul><li>[`NULL`] None</li><li>[0] Soul</li><li>[1] Return (Wind)</li><li>[2] Pool (Bag)</li><li>[3] Comeback (Door)</li><li>[4] Draw (Book)</li><li>[5] Shot (Burn)</li><li>[6] Treasure (Bar)</li><li>[7] Gate</li><li>[8] Standby</li><ul>
+card_flavor | varchar | Any string | | A short excerpt, usually describing the card's illustration
+card_ability | varchar | Any string | [NN] | The valid moves the card can perform
 
 ### Characters
 Column | Data Type | Valid Values | Constraints | Description
@@ -63,6 +63,8 @@ restriction_type | varchar | Any string | [NN] | A description of the restrictio
 restriction_group_id | smallint | Any small numeric value | [NN] | An identifier to group cards that fall into a specific restriction/ban
 
 ### Abilities
+A table designed for search
+
 Column | Data Type | Valid Values | Constraints | Description
 --- | --- | --- | --- | ---
 card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised of the set (X), Side (S), set number, and card number. Also known officially as the "Collection ID"
