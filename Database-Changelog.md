@@ -1,6 +1,6 @@
 # Changelog
 
-## Revisoin 4
+## Revision 4
  * Modified rows pertaining to the card's trigger to better reflect the three card types.
  
 ## Revision 3
