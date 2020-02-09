@@ -1,4 +1,8 @@
 # Changelog
+
+## Revisoin 4
+ * Modified rows pertaining to the card's trigger to better reflect the three card types.
+ 
 ## Revision 3
  * Added rows to `Errata`, `Climax`, and `Restrictions` tables
  * Improved naming of rows to make it readable
