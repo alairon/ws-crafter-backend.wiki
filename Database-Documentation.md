@@ -16,7 +16,7 @@ set_side | boolean, NULL | true, false, NULL | | Whether the card is affiliated 
 total_cards | integer | Any number | [NN] | The total amount of cards in the set
 release_date | date | YYYY-MM-DD | [NN][UQ] |The date in which the set was released
 
-### Common Columns
+### General Columns
 Column | Data Type | Valid Values | Constraints | Description
 --- | --- | --- | --- | ---
 card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised of the set (X), Side (S), set number, and card number. Also known officially as the "Collection ID"
