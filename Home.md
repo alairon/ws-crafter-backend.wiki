@@ -6,7 +6,7 @@ This wiki will cover the backend components of WS Crafter. If you are looking fo
 ## Wiki Overview
 About | Setup | Technical
 :---: | :---: | :---:
-![info icon](/img/info.svg) | ![gear icon](/img/tool.svg) | ![book icon](/img/book.svg)
+![info icon](img/info.svg) | ![gear icon](img/tool.svg) | ![book icon](img/book.svg)
 Information about the project -- what it does and why it's being created | A guide to installing and running the program | Technical information behind WS Crafter
 
 ## Development
