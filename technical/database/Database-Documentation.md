@@ -1,4 +1,4 @@
-[![home icon](img/small-20px/home.svg) Home](home) ➤ [Technical Details](Technical-Details) ➤ Database Documentation
+[![home icon](img/text-16px/home.svg) Home](home) ➤ [![book-open icon](img/text-16px/book-open.svg) Technical Details](Technical-Details) ➤ ![database icon](img/text-16px/database.svg) Database Documentation
 
 ## MySQL Constraints
 Code | Definition

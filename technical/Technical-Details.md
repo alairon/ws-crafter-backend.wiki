@@ -1,1 +1,1 @@
-[Home](home) ➤ Technical Details
+[![home icon](img/text-16px/home.svg) Home](home) ➤ ![book-open icon](img/text-16px/book-open.svg) Technical Details

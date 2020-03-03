@@ -1,3 +1,3 @@
-[![Home icon](img/small-20px/home.svg) Home](home) ➤ [![tool icon](img/small-20px/tool.svg) Technical Details](Technical-Details) ➤ ![check-circle icon](img/small-20px/check-circle.svg) Testing
+[![home icon](img/text-16px/home.svg) Home](home) ➤ [![book-open icon](img/text-16px/book-open.svg) Technical Details](Technical-Details) ➤ ![check-circle icon](img/text-16px/check-circle.svg) Testing Details
 
 This page will go over the testing methods used for this project.

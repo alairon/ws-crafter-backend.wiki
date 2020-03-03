@@ -1,4 +1,4 @@
-[Home](home) ➤ [Technical Details](Technical-Details) ➤ Database Changelog
+[![home icon](img/text-16px/home.svg) Home](home) ➤ [![book-open icon](img/text-16px/book-open.svg) Technical Details](Technical-Details) ➤ ![database icon](img/text-16px/database.svg) Database Changelog
 
 ## Revision 4
  * Modified rows pertaining to the card's trigger to better reflect the three card types.
