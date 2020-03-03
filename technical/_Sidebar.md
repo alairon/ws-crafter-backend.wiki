@@ -1,7 +1,10 @@
 **[![home icon](img/small-20px/home.svg) Home](home)**
 
-### Technical Details
+### [![book-open icon](img/small-20px) Technical Details](Technical-Details)
 
-![database icon](img/small-20px/database.svg) Database<br>
-[Documentation](Database-Documentation)<br>
-[Changelog](Database-Changelog)
+**Database**<br>
+&nbsp;&nbsp;[Documentation](Database-Documentation)<br>
+&nbsp;&nbsp;[Changelog](Database-Changelog)
+
+[![info icon](img/small-20px/info.svg) About](About-WS-Crafter)<br>
+[![tool icon](img/small-20px/tool.svg) Setup](Setup)<br>
