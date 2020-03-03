@@ -1,4 +1,4 @@
-### Home
-[About](about)<br>
-[Setup](setup)<br>
-[Technical Details](details)
+#### [Home](home)
+#### [About](about)
+#### [Setup](setup)
+#### [Technical Details](details)
