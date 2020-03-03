@@ -1,1 +1,1 @@
-[Home](home) ➤ Setup
+[![home icon](img/text-16px/home.svg) Home](home) ➤ [![book-open icon](img/text-16px/tool.svg) Setup
