@@ -4,6 +4,3 @@
 **Database**
 &nbsp;&nbsp;[Documentation](Database-Documentation)<br>
 &nbsp;&nbsp;[Changelog](Database-Changelog)
-
-[![info icon](img/small-20px/info.svg) About](About-WS-Crafter)<br>
-[![tool icon](img/small-20px/tool.svg) Setup](Setup)<br>
