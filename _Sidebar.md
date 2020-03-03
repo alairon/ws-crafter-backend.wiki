@@ -1,4 +1,4 @@
 **[Home](home)**<br>
-**[About](about)**<br>
-**[Setup](setup)**<br>
-**[Technical Details](details)**
+**[About](About)**<br>
+**[Setup](Setup)**<br>
+**[Technical Details](Details)**
