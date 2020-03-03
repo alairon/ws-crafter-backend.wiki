@@ -9,12 +9,14 @@ UQ | Unique
 -----
 # wsCards_en
 ### Meta
+This table contains information about the set.
 Column | Data Type | Valid Values | Constraints | Description
 --- | --- | --- | --- | ---
 set_id | varchar | XXX | [PK][NN][UQ] | The alphanumeric string identifying the set
 set_name | varchar | Any string | [NN][UQ] | The set's name
 set_number | smallint | Any numeric value less than 32767 | | The number identifying the set. Some cards do not have a set number, but for those that do, it's found immediately after the side identifier
-set_side | boolean, NULL | true, false, NULL | | Whether the card is affiliated with the Weiß [0] or Schwartz [1] side of the game. Note that some cards are associated with both [NULL] sides (e.g. `BWC2016/WS01EN`, Cheering Shiyoko).
+set_side | boolean, NULL | true, false, NULL | | Whether the card is affiliated with the Weiß [0] or Schwartz [1] side of the game. Note that some cards are associated with both [NULL] sides (e.g. `BWC2016/WS01EN`, Cheering Shiyoko)
+series_set | varchar | Any string | | Despite sets having a unique `set_name`, they may be from the same series. Sets that share the same `series_set_name` value can be mixed as per the Neo Standard specification (e.g. `Fate/Zero [FZ]`, `Fate/Stay Night [FS]` and `Bakemonogatari [BM]`, `Nisemonogatari [NM]`). Refer to [the rules](https://en.ws-tcg.com/rules/deck/) for more information
 total_cards | smallint | Any number less than 32767 | [NN] | The total amount of cards in the set
 release_date | date | YYYY-MM-DD | [NN][UQ] |The date in which the set was released
 
