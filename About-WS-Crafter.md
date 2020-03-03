@@ -1,2 +1,2 @@
-[Home](..) >> About
+[Home](home) >> About
 # About WS Crafter
