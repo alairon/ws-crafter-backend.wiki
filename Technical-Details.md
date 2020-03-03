@@ -1,1 +1,1 @@
--
+[Home](home) ➤ Technical Details
