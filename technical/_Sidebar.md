@@ -1,6 +1,6 @@
 **[![home icon](img/small-20px/home.svg) Home](home)**
 
-### [![book-open icon](img/small-20px) Technical Details](Technical-Details)
+### [![book-open icon](img/small-20px/book-open.svg) Technical Details](Technical-Details)
 
 **Database**<br>
 &nbsp;&nbsp;[Documentation](Database-Documentation)<br>
