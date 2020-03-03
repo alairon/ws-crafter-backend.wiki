@@ -1,3 +1,5 @@
+[![home icon](img/small-20px/home.svg) Home](home) ➤ [Technical Details](Technical-Details) ➤ Database Documentation
+
 ## MySQL Constraints
 Code | Definition
 --- | ---
