@@ -1,4 +1,4 @@
-# Sidebar Test
-
-- List 1
-- List 2
+### Home
+[About](about)<br>
+[Setup](setup)<br>
+[Technical Details](details)
