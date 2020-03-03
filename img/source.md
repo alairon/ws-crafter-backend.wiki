@@ -1,1 +1,0 @@
-These icons are taken from [feathericons](https://feathericons.com/)
