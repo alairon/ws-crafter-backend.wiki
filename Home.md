@@ -10,6 +10,7 @@ This wiki will cover the backend components of WS Crafter. If you are looking fo
 Information about the project | A guide to installing and running the program | Technical information behind WS Crafter
 
 ## Development
+![Travis CI Build Status](https://travis-ci.com/alairon/ws-crafter-backend.svg?branch=master)<br>
 WS Crafter is currently in its early stages. Look forward for more information and documentation in the near future.
 Here's an overview of what's currently being worked on:
 
