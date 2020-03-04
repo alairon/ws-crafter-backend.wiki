@@ -7,7 +7,7 @@ This wiki will cover the backend components of WS Crafter. If you are looking fo
 [About](About-WS-Crafter) | [Setup](Setup) | [Technical](Technical-Details)
 :---: | :---: | :---:
 ![info icon](img/large-56px/info.svg) | ![gear icon](img/large-56px/tool.svg) | ![book icon](img/large-56px/book.svg)
-Information about the project -- what it does and why it's being created | A guide to installing and running the program | Technical information behind WS Crafter
+Information about the project | A guide to installing and running the program | Technical information behind WS Crafter
 
 ## Development
 WS Crafter is currently in its early stages. Look forward for more information and documentation in the near future.
