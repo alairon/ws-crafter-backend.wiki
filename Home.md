@@ -3,7 +3,7 @@
 
 This wiki will cover the backend components of WS Crafter. If you are looking for documentation regarding some of the frontend, that will be made available at a later date (along with its repo).
 
-## Wiki Overview
+## Wiki Sections
 [About](About-WS-Crafter) | [Setup](Setup) | [Technical](Technical-Details)
 :---: | :---: | :---:
 ![info icon](img/large-56px/info.svg) | ![gear icon](img/large-56px/tool.svg) | ![book icon](img/large-56px/book.svg)
