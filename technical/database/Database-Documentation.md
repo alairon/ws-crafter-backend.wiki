@@ -2,17 +2,16 @@
 
 # wsCards_en
 
-| Table of Contents |
-|---|
-|[wsCards_en](#wsCards_en)|
-|&nbsp;&nbsp;[Meta](#Meta)|
-|&nbsp;&nbsp;[General](#General)|
-|&nbsp;&nbsp;[Characters](#Characters)|
-|&nbsp;&nbsp;[Event](#Event)|
-|&nbsp;&nbsp;[Climax](#Climax)|
-|&nbsp;&nbsp;[Errata](#Errata)|
-|&nbsp;&nbsp;[Restrictions](#restrictionsban-list)|
-|&nbsp;&nbsp;[Abilities](#Abilities)|
+### Tables
+
+**Set Information**<br>
+[Meta](#Meta)
+
+**Card Information**<br>
+[General](#General) | [Characters](#Characters) | [Event](#Event) | [Climax](#Climax) | [Abilities](#Abilities)
+
+**Special Fields**<br>
+[Errata](#Errata) | [Restrictions](#restrictionsban-list) 
 
 ---
 
@@ -80,6 +79,19 @@ Column | Data Type | Valid Values | Constraints | Description
 card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised of the set (X), Side (S), set number, and card number. Also known officially as the "Collection ID"
 card_trigger | tinyint | Any number, NULL | | Denotes the trigger icon on the card. <br><ul><li>[NULL] None</li><li>[0] Soul +1</li><li>[1] Soul +2</li><li>[2] Return (Wind)</li><li>[3] Pool (Bag)</li><li>[4] Comeback (Door)</li><li>[5] Draw (Book)</li><li>[6] Shot (Burn)</li><li>[7] Treasure (Bar)</li><li>[8] Gate</li><li>[9] Standby</li><ul>
 
+### Abilities
+A table containing data more optimized for searching.
+
+Column | Data Type | Valid Values | Constraints | Description
+--- | --- | --- | --- | ---
+card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised of the set (X), Side (S), set number, and card number. Also known officially as the "Collection ID"
+ability1_text | varchar | Any String | | The text for the card's first ability
+ability1_type | tinyint | Any small number | | Act [0], Auto [1], Continuous [2]
+ability2_text | varchar | Any String | | The text for the card's second ability
+ability2_type | tinyint | Any small number | | Act [0], Auto [1], Continuous [2]
+ability3_text | varchar | Any String | | The text for the card's third ability
+ability3_type | tinyint | Any small number | | Act [0], Auto [1], Continuous [2]
+
 ### Errata
 This table shows changes that Bushiroad made to the cards after production/printing, as well as its original value.
 
@@ -97,16 +109,3 @@ Column | Data Type | Valid Values | Constraints | Description
 card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised of the set (X), Side (S), set number, and card number. Also known officially as the "Collection ID"
 restriction_type | varchar | Any string | [NN] | A description of the restriction
 restriction_group_id | tinyint | Any small numeric value | [NN] | An identifier to group cards that fall into a specific restriction/ban
-
-### Abilities
-A table containing data more optimized for searching.
-
-Column | Data Type | Valid Values | Constraints | Description
---- | --- | --- | --- | ---
-card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised of the set (X), Side (S), set number, and card number. Also known officially as the "Collection ID"
-ability1_text | varchar | Any String | | The text for the card's first ability
-ability1_type | tinyint | Any small number | | Act [0], Auto [1], Continuous [2]
-ability2_text | varchar | Any String | | The text for the card's second ability
-ability2_type | tinyint | Any small number | | Act [0], Auto [1], Continuous [2]
-ability3_text | varchar | Any String | | The text for the card's third ability
-ability3_type | tinyint | Any small number | | Act [0], Auto [1], Continuous [2]
