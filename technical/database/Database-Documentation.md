@@ -8,7 +8,7 @@
 [Meta](#Meta)
 
 **Card Information**<br>
-[General](#General) | [Characters](#Characters) | [Event](#Event) | [Climax](#Climax) | [Abilities](#Abilities)
+[General](#General-Columns) | [Characters](#Characters) | [Event](#Event) | [Climax](#Climax) | [Abilities](#Abilities)
 
 **Special Fields**<br>
 [Errata](#Errata) | [Restrictions](#restrictionsban-list) 
