@@ -28,7 +28,7 @@ series_set | varchar | Any string | | Despite sets having a unique `set_name`, t
 total_cards | smallint | Any number less than 32767 | [NN] | The total amount of cards in the set
 release_date | date | YYYY-MM-DD | [NN][UQ] |The date in which the set was released
 
-[Return to top](#wsCards_en)
+[![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
 
 ### General Columns
 This table contains common data that all cards share, regardless of its type.
@@ -47,7 +47,7 @@ card_flavor | varchar | Any string | | A short excerpt, usually describing the c
 card_ability | varchar | Any string | [NN] | The valid moves the card can perform
 card_img | varchar | Any string | | A string denoting the string's image location
 
-[Return to top](#wsCards_en)
+[![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
 
 ### Characters
 This table contains data that are specific to character type cards.
@@ -64,7 +64,7 @@ card_trigger | smallint | Any number, NULL | | Denotes the trigger icon on the c
 card_trait1 | varchar | Any string | | The first trait a character may have
 card_trait2 | varchar | Any string | | The second trait a character may have
 
-[Return to top](#wsCards_en)
+[![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
 
 ### Event
 This table contains data unique to Event cards.
@@ -77,7 +77,7 @@ card_cost | tinyint | 0 .. 9 | [NN] | The cost required to play the card from ha
 card_icon | tinyint | 0, 1, 2 | [NN] | None [0], Counter [1], Clock [2]
 card_trigger | tinyint | Any number, NULL | | Denotes the trigger icon on the card. <br><ul><li>[NULL] None</li><ul>
 
-[Return to top](#wsCards_en)
+[![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
 
 ### Climax
 This table contains data unique to Climax cards.
@@ -87,7 +87,7 @@ Column | Data Type | Valid Values | Constraints | Description
 card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised of the set (X), Side (S), set number, and card number. Also known officially as the "Collection ID"
 card_trigger | tinyint | Any number, NULL | | Denotes the trigger icon on the card. <br><ul><li>[NULL] None</li><li>[0] Soul +1</li><li>[1] Soul +2</li><li>[2] Return (Wind)</li><li>[3] Pool (Bag)</li><li>[4] Comeback (Door)</li><li>[5] Draw (Book)</li><li>[6] Shot (Burn)</li><li>[7] Treasure (Bar)</li><li>[8] Gate</li><li>[9] Standby</li><ul>
 
-[Return to top](#wsCards_en)
+[![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
 
 ### Abilities
 A table containing data more optimized for searching.
@@ -102,7 +102,7 @@ ability2_type | tinyint | Any small number | | Act [0], Auto [1], Continuous [2]
 ability3_text | varchar | Any String | | The text for the card's third ability
 ability3_type | tinyint | Any small number | | Act [0], Auto [1], Continuous [2]
 
-[Return to top](#wsCards_en)
+[![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
 
 ### Errata
 This table shows changes that Bushiroad made to the cards after production/printing, as well as its original value.
@@ -113,7 +113,7 @@ card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised
 errata_location | varchar | The affected field | [NN] | This field describes the location as to where the errata is located. Examples include a typo in the ability, incorrect level, incorrect color, etc.
 errata_description | varchar | The correction | [NN] | This field contains data about the original text that appeared on the card
 
-[Return to top](#wsCards_en)
+[![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
 
 ### Restrictions/Ban list
 Despite the EN sets mostly avoiding the ban list that the JP game uses, there are a few that are restricted. This table contains that data.
@@ -124,4 +124,4 @@ card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised
 restriction_type | varchar | Any string | [NN] | A description of the restriction
 restriction_group_id | tinyint | Any small numeric value | [NN] | An identifier to group cards that fall into a specific restriction/ban
 
-[Return to top](#wsCards_en)
+[![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
