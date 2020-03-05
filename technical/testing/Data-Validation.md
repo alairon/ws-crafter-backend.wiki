@@ -53,7 +53,27 @@ This function will also return `false` if the object is a `NaN` (Not a Number), 
 **Purpose**: Checks the object if it is a Gregorian calendar date in the YYYY-MM-DD format. The object must also be a string.<br>
 **Method**: <br>
 &nbsp;&nbsp;[A] The function will check if the object is a string.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[PASS] Proceed to [B]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[FAIL] Proceed to [F]<br>
 &nbsp;&nbsp;[B] The string will be passed into a regular expression to determine if it's in the correct format.<br>
-&nbsp;&nbsp;[C] Both cases pass -- it's a valid string in the correct format.<br>
-**Returns**: If function reaches [C], it returns `true`. It returns `false` if it failed at either [A] or [B].<br>
-**Limitations**: It will correctly determine if the month has 28/29/30/31 days or take into account of leap years.
+&nbsp;&nbsp;&nbsp;&nbsp;[PASS] Proceed to [C]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[FAIL] Return `false`<br>
+&nbsp;&nbsp;[C] Check if the `month` is 2 (February)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[TRUE] Proceed to [C1]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[FALSE] Proceed to [D]<br>
+&nbsp;&nbsp;[C1] Check if the `year` is a leap year.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[TRUE] Proceed to [C2]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[FALSE] Proceed to [C3]<br>
+&nbsp;&nbsp;[C2] Check if `day` is less than 30<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[TRUE] Return `true`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[FALSE] Return `false`<br>
+&nbsp;&nbsp;[C3] Check if `day` is greater than 28<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[TRUE] Return `false`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[FALSE] Return `true`<br>
+&nbsp;&nbsp;[D] Check if `month` is set to either 4, 6, 9 or 11 (they have 30 days in a month)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[TRUE] Proceed to [D1]<br>
+&nbsp;&nbsp;[D1] Check if `day` is greater than 30<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[TRUE] Return `false`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[FALSE] Return `true`<br>
+&nbsp;&nbsp;[F] Return `false`<br>
+**Returns**: `true` or `false`, depending on if it passes as a valid date.
