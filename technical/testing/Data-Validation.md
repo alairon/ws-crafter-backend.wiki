@@ -50,7 +50,7 @@ This function will also return `false` if the object is a `NaN` (Not a Number), 
 **Returns**: `true` if it is. Returns `false` otherwise.
 
 ### isValidDate(object)
-**Purpose**: Checks the object if it is a Gregorian calendar date in the YYYY-MM-DD format. The object must also be a string.
+**Purpose**: Checks the object if it is a Gregorian calendar date in the YYYY-MM-DD format. The object must also be a string.<br>
 **Method**: <br>
 &nbsp;&nbsp;[A] The function will check if the object is a string.<br>
 &nbsp;&nbsp;[B] The string will be passed into a regular expression to determine if it's in the correct format.<br>
