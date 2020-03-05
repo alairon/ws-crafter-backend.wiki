@@ -1,13 +1,21 @@
 [![home icon](img/text-16px/home.svg) Home](home) ➤ [![book-open icon](img/text-16px/book-open.svg) Technical Details](Technical-Details) ➤ ![database icon](img/text-16px/database.svg) Database Documentation
 
-## MySQL Constraints
-Code | Definition
---- | ---
-PK | Primary Key
-NN | Not Null
-UQ | Unique
------
 # wsCards_en
+
+| Table of Contents |
+|---|
+|[wsCards_en](#wsCards_en)|
+|&nbsp;&nbsp;[Meta](#Meta)|
+|&nbsp;&nbsp;[General](#General)|
+|&nbsp;&nbsp;[Characters](#Characters)|
+|&nbsp;&nbsp;[Event](#Event)|
+|&nbsp;&nbsp;[Climax](#Climax)|
+|&nbsp;&nbsp;[Errata](#Errata)|
+|&nbsp;&nbsp;[Restrictions](#restrictionsban-list)|
+|&nbsp;&nbsp;[Abilities](#Abilities)|
+
+---
+
 ### Meta
 This table contains information about the set.
 
