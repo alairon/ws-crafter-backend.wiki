@@ -31,7 +31,7 @@ en_name | varchar | Any string | [NN] | The English name for the card
 jp_name | varchar CHARACTER SET utf8mb4 | Any UTF-8 string | | The Japanese name for the card, if available (Section 2.1.1.3 of the comprehensive rules)
 set_id | varchar | Any string | [NN] | The alphanumeric string identifying the set
 card_number | varchar | Any numeric value | [NN] | The card's number within the set
-card_rarity | smallint | C, U, R, RR, RRR, SR, SP, PR, TD | [NN] | The rarity of a card
+card_rarity | smallint | C, U, R, RR, RRR, SR, SP, CC, CR, RR+, XR, SSP, SEC, PR, TD | [NN] | The rarity of a card
 card_type | tinyint | true, false, NULL | | Denotes the card's type. <br><ul><li>[NULL] Character</li><li>[0] Event</li><li>[1] Climax</li></ul>
 card_color | tinyint | 0, 1, 2, 3, 4 | [NN] | Denotes the card's color type <br><ul><li>[0] Red</li><li>[1] Blue</li><li>[2] Green</li><li>[3] Yellow</li><li>[4] Purple</li></ul>
 card_flavor | varchar | Any string | | A short excerpt, usually describing the card's illustration
