@@ -1,5 +1,8 @@
 [![home icon](img/text-16px/home.svg) Home](home) ➤ [![book-open icon](img/text-16px/book-open.svg) Technical Details](Technical-Details) ➤ ![database icon](img/text-16px/database.svg) Database Changelog
 
+## Revision 7
+ * Added 'DD' (Demo Deck) rarity to row `card_rarity` in table `general`.
+
 ## Revision 6
  * Added additional rarities to row `card_rarity` in table `general`.
 
