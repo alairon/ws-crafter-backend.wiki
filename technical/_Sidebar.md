@@ -5,8 +5,11 @@
 &nbsp;&nbsp;[Documentation](Database-Documentation)<br>
 &nbsp;&nbsp;[Changelog](Database-Changelog)
 
-**Testing**<br>
-&nbsp;&nbsp;[Data Validation](Data-Validation)
-
 **API**<br>
 &nbsp;&nbsp;[Documentation](API-Documentation)
+
+**Error Codes**<br>
+&nbsp;&nbsp;[Error Codes (EN)](Error-Codes-EN)
+
+**Testing**<br>
+&nbsp;&nbsp;[Data Validation](Data-Validation)
