@@ -1,7 +1,5 @@
 [![home icon](img/text-16px/home.svg) Home](home) ➤ [![book-open icon](img/text-16px/book-open.svg) Technical Details](Technical-Details) ➤ ![alert-triangle icon](img/text-16px/alert-triangle.svg) Error Codes (EN)
 
-# English Error Code Strings
-
 ## 00 - General Codes
 Code | Error Message | Description
 --- | --- | ---
