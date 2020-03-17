@@ -130,7 +130,7 @@ errata_description | varchar | The correction | [NN] | This field contains data 
 [< Abilities](#Abilities) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> Restrictions/Ban List](#RestrictionsBan-List)
 
 ### Restrictions/Ban list
-[< Errata](#Errata) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
+[< Errata](#Errata) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | End
 
 Despite the EN sets mostly avoiding the ban list that the JP game uses, there are a few that are restricted. This table contains that data.
 
@@ -140,4 +140,4 @@ card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised
 restriction_type | varchar | Any string | [NN] | A description of the restriction
 restriction_group_id | tinyint | Any small numeric value | [NN] | An identifier to group cards that fall into a specific restriction/ban
 
-[< Errata](#Errata) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
+[< Errata](#Errata) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | End
