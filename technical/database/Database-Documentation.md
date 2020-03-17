@@ -16,6 +16,8 @@
 ---
 
 ### Meta
+[![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> General](#General-Columns)
+
 This table contains information about the set.
 
 Column | Data Type | Valid Values | Constraints | Description
@@ -31,6 +33,8 @@ release_date | date | YYYY-MM-DD | [NN][UQ] |The date in which the set was relea
 [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> General](#General-Columns)
 
 ### General Columns
+[< Meta](#Meta) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> Characters](#Characters)
+
 This table contains common data that all cards share, regardless of its type.
 
 Column | Data Type | Valid Values | Constraints | Description
@@ -50,6 +54,8 @@ card_img | varchar | Any string | | A string denoting the string's image locatio
 [< Meta](#Meta) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> Characters](#Characters)
 
 ### Characters
+[< General](#General-Columns) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> Event](#Event)
+
 This table contains data that are specific to character type cards.
 
 Column | Data Type | Valid Values | Constraints | Description
@@ -67,6 +73,8 @@ card_trait2 | varchar | Any string | | The second trait a character may have
 [< General](#General-Columns) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> Event](#Event)
 
 ### Event
+[< Characters](#Characters) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> Climax](#Climax)
+
 This table contains data unique to Event cards.
 
 Column | Data Type | Valid Values | Constraints | Description
@@ -80,6 +88,8 @@ card_trigger | tinyint | Any number, NULL | | Denotes the trigger icon on the ca
 [< Characters](#Characters) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> Climax](#Climax)
 
 ### Climax
+[< Event](#Event) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> Abilities](#Abilities)
+
 This table contains data unique to Climax cards.
 
 Column | Data Type | Valid Values | Constraints | Description
@@ -90,6 +100,8 @@ card_trigger | tinyint | Any number, NULL | | Denotes the trigger icon on the ca
 [< Event](#Event) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> Abilities](#Abilities)
 
 ### Abilities
+[< Climax](#Climax) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> Errata](#Errata)
+
 A table containing data more optimized for searching.
 
 Column | Data Type | Valid Values | Constraints | Description
@@ -105,6 +117,8 @@ ability3_type | tinyint | Any small number | | Act [0], Auto [1], Continuous [2]
 [< Climax](#Climax) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> Errata](#Errata)
 
 ### Errata
+[< Abilities](#Abilities) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> Restrictions/Ban List](#RestrictionsBan-List)
+
 This table shows changes that Bushiroad made to the cards after production/printing, as well as its original value.
 
 Column | Data Type | Valid Values | Constraints | Description
@@ -116,6 +130,8 @@ errata_description | varchar | The correction | [NN] | This field contains data 
 [< Abilities](#Abilities) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en) | [> Restrictions/Ban List](#RestrictionsBan-List)
 
 ### Restrictions/Ban list
+[< Errata](#Errata) | [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
+
 Despite the EN sets mostly avoiding the ban list that the JP game uses, there are a few that are restricted. This table contains that data.
 
 Column | Data Type | Valid Values | Constraints | Description
