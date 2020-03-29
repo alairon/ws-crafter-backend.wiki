@@ -48,7 +48,7 @@ card_rarity | smallint | C, U, R, RR, RRR, SR, SP, CC, CR, PR, TD, DD, RR+, XR, 
 card_type | tinyint | 0, 1, 2 | [NN] | Denotes the card's type. <br><ul><li>[0] Character</li><li>[1] Event</li><li>[2] Climax</li></ul>
 card_color | tinyint | 0, 1, 2, 3, 4 | [NN] | Denotes the card's color type <br><ul><li>[0] Red</li><li>[1] Blue</li><li>[2] Green</li><li>[3] Yellow</li><li>[4] Purple</li></ul>
 card_flavor | varchar | Any string | | A short excerpt, usually describing the card's illustration
-card_ability | varchar | Any string | [NN] | The valid moves the card can perform
+card_ability | varchar | Any string | | The valid moves the card can perform
 card_img | varchar | Any string | | A string denoting the string's image location
 
 [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
@@ -66,7 +66,7 @@ card_cost | tinyint | 0 .. 9 | [NN] | The cost required to play the card from ha
 card_icon | tinyint | 0, 1, 2 | [NN] | None [0], Counter [1], Clock [2]
 card_power | smallint | Any numeric value | [NN] | The base attack power of a card when used in battle
 card_soul | tinyint | 0, 1, 2 | [NN] | The base amount of soul (clock) damage dealt during offensive battle
-card_trigger | smallint | Any number, NULL | | Denotes the trigger icon on the card. <br><ul><li>[NULL] None</li><li>[0] Soul +1</li><ul>
+card_trigger | tinyint | Any number, NULL | | Denotes the trigger icon on the card. <br><ul><li>[NULL] None</li><li>[0] Soul +1</li><ul>
 card_trait1 | varchar | Any string | | The first trait a character may have
 card_trait2 | varchar | Any string | | The second trait a character may have
 
