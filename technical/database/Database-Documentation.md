@@ -28,7 +28,7 @@ set_number | smallint | Any numeric value less than 32767 | | The number identif
 set_side | boolean, NULL | true, false, NULL | | Whether the card is affiliated with the Weiß [0] or Schwartz [1] side of the game. Note that some cards are associated with both [NULL] sides (e.g. `BWC2016/WS01EN`, Cheering Shiyoko)
 series_set | varchar | Any string | [NN] | An identifier representing the series under the Neo-Standard. Sets that share the same `series_set` value can be mixed as per the Neo Standard specification (e.g. `Fate/Zero [FZ]`, `Fate/Stay Night [FS]` and `Bakemonogatari [BM]`, `Nisemonogatari [NM]`). Refer to [the rules](https://en.ws-tcg.com/rules/deck/) for more information
 total_cards | smallint | Any number less than 32767 | [NN] | The total amount of cards in the set
-release_date | date | YYYY-MM-DD | [NN][UQ] |The date in which the set was released
+release_date | date | YYYY-MM-DD | [NN] |The date in which the set was released
 
 [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
 
