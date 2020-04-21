@@ -62,14 +62,15 @@ This table contains data that are specific to character type cards.
 Column | Data Type | Valid Values | Constraints | Description
 --- | --- | --- | --- | ---
 card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised of the set (X), Side (S), set number, and card number. Also known officially as the "Collection ID"
-card_level | tinyint | 0, 1, 2, 3 | [NN] | The card's level
-card_cost | tinyint | 0 .. 9 | [NN] | The cost required to play the card from hand
-card_icon | tinyint | 0, 1, 2 | [NN] | None [0], Counter [1], Clock [2]
+card_level | smallint | 0, 1, 2, 3 | [NN] | The card's level
+card_cost | smallint | 0 .. 9 | [NN] | The cost required to play the card from hand
+card_icon | smallint | 0, 1, 2 | [NN] | None [0], Counter [1], Clock [2]
 card_power | smallint | Any numeric value | [NN] | The base attack power of a card when used in battle
-card_soul | tinyint | 0, 1, 2 | [NN] | The base amount of soul (clock) damage dealt during offensive battle
-card_trigger | tinyint | Any number, NULL | | Denotes the trigger icon on the card. <br><ul><li>[NULL] None</li><li>[0] Soul +1</li><ul>
-card_trait1 | varchar | Any string | | The first trait a character may have
-card_trait2 | varchar | Any string | | The second trait a character may have
+card_soul | smallint | 0, 1, 2 | [NN] | The base amount of soul (clock) damage dealt during offensive battle
+card_trigger | smallint | Any number, NULL | | Denotes the trigger icon on the card. <br><ul><li>[NULL] None</li><li>[0] Soul +1</li><ul>
+card_trait_1 | varchar | Any string | | The first trait a character may have
+card_trait_2 | varchar | Any string | | The second trait a character may have
+card_trait_3 | varchar | Any string | | The third trait a character may have
 
 [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
 
@@ -80,11 +81,11 @@ This table contains data unique to Event cards.
 
 Column | Data Type | Valid Values | Constraints | Description
 --- | --- | --- | --- | ---
-card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised of the set (X), Side (S), set number, and card number. Also known officially as the "Collection ID"
-card_level | tinyint | 0, 1, 2, 3 | [NN] | The card's level
-card_cost | tinyint | 0 .. 9 | [NN] | The cost required to play the card from hand
-card_icon | tinyint | 0, 1, 2 | [NN] | None [0], Counter [1], Clock [2]
-card_trigger | tinyint | Any number, NULL | | Denotes the trigger icon on the card. <br><ul><li>[NULL] None</li><ul>
+card_id | smallint | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised of the set (X), Side (S), set number, and card number. Also known officially as the "Collection ID"
+card_level | smallint | 0, 1, 2, 3 | [NN] | The card's level
+card_cost | smallint | 0 .. 9 | [NN] | The cost required to play the card from hand
+card_icon | smallint | 0, 1, 2 | [NN] | None [0], Counter [1], Clock [2]
+card_trigger | smallint | Any number, NULL | | Denotes the trigger icon on the card. <br><ul><li>[NULL] None</li><ul>
 
 [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
 
@@ -96,7 +97,7 @@ This table contains data unique to Climax cards.
 Column | Data Type | Valid Values | Constraints | Description
 --- | --- | --- | --- | ---
 card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised of the set (X), Side (S), set number, and card number. Also known officially as the "Collection ID"
-card_trigger | tinyint | Any number, NULL | | Denotes the trigger icon on the card. <br><ul><li>[NULL] None</li><li>[0] Soul +1</li><li>[1] Soul +2</li><li>[2] Return (Wind)</li><li>[3] Pool (Bag)</li><li>[4] Comeback (Door)</li><li>[5] Draw (Book)</li><li>[6] Shot (Burn)</li><li>[7] Treasure (Bar)</li><li>[8] Gate</li><li>[9] Standby</li><ul>
+card_trigger | smallint | Any number, NULL | | Denotes the trigger icon on the card. <br><ul><li>[NULL] None</li><li>[0] Soul +1</li><li>[1] Soul +2</li><li>[2] Return (Wind)</li><li>[3] Pool (Bag)</li><li>[4] Comeback (Door)</li><li>[5] Draw (Book)</li><li>[6] Shot (Burn)</li><li>[7] Treasure (Bar)</li><li>[8] Gate</li><li>[9] Standby</li><ul>
 
 [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
 
@@ -109,11 +110,11 @@ Column | Data Type | Valid Values | Constraints | Description
 --- | --- | --- | --- | ---
 card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised of the set (X), Side (S), set number, and card number. Also known officially as the "Collection ID"
 ability1_text | varchar | Any String | | The text for the card's first ability
-ability1_type | tinyint | Any small number | | Act [0], Auto [1], Continuous [2]
+ability1_type | smallint | Any small number | | Act [0], Auto [1], Continuous [2]
 ability2_text | varchar | Any String | | The text for the card's second ability
-ability2_type | tinyint | Any small number | | Act [0], Auto [1], Continuous [2]
+ability2_type | smallint | Any small number | | Act [0], Auto [1], Continuous [2]
 ability3_text | varchar | Any String | | The text for the card's third ability
-ability3_type | tinyint | Any small number | | Act [0], Auto [1], Continuous [2]
+ability3_type | smallint | Any small number | | Act [0], Auto [1], Continuous [2]
 
 [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
 
@@ -139,6 +140,6 @@ Column | Data Type | Valid Values | Constraints | Description
 --- | --- | --- | --- | ---
 card_id | varchar | XXX/S##-### | [PK][NN][UQ] | The card's unique ID. Comprised of the set (X), Side (S), set number, and card number. Also known officially as the "Collection ID"
 restriction_type | varchar | Any string | [NN] | A description of the restriction
-restriction_group_id | tinyint | Any small numeric value | [NN] | An identifier to group cards that fall into a specific restriction/ban
+restriction_group_id | smallint | Any small numeric value | [NN] | An identifier to group cards that fall into a specific restriction/ban
 
 [![chevron-up](img/text-16px/chevron-up.svg)Return to top](#wsCards_en)
