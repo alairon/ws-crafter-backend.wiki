@@ -21,7 +21,7 @@ eslint-plugin-react | 7.19.03
 mocha | 7.1.2
 
 ## Database
-WS Crafter makes use of MySQL 8 Community for its database needs. There is currently one defined database: `wsCards_en`, which you can [read the documentation](Database-Documentation) of.
+WS Crafter makes use of Postgres 12 for its database needs. There is currently one defined database: `cards_en`, which you can [read the documentation](Database-Documentation) of.
 
 ## API
 Content is served to the requester using Express.js. As this project hasn't gotten to a point where users can create their own decks, the API will only support `GET` requests.
