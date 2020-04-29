@@ -1,5 +1,5 @@
 ## Introduction 
-**WS Crafter** is an open source database/deck builder based on Bushiroad's card game, [Weiß (Weiss) Schwarz](https://en.ws-tcg.com/). This project is powered by [Node](https://nodejs.org), [Express.js](https://expressjs.com) and [MySQL](https://www.mysql.com).
+**WS Crafter** is an open source database/deck builder based on Bushiroad's card game, [Weiß (Weiss) Schwarz](https://en.ws-tcg.com/). This project is powered by [Node](https://nodejs.org), [Express.js](https://expressjs.com) and [PostgreSQL](https://www.postgresql.org/) over at [Heroku](https://heroku.com). Older builds of this project used [MySQL](https://www.mysql.com).
 
 This wiki will cover the backend components of WS Crafter. If you are looking for documentation regarding some of the frontend, that will be made available at a later date (along with its repo).
 
@@ -10,10 +10,9 @@ This wiki will cover the backend components of WS Crafter. If you are looking fo
 Information about the project | A guide to installing, configuring and running the program | Technical information behind WS Crafter
 
 ## Development
-[![Build Status](https://travis-ci.com/alairon/ws-crafter-backend.svg?branch=master)](https://travis-ci.com/alairon/ws-crafter-backend)<br>
+Master: [![Build Status](https://travis-ci.com/alairon/ws-crafter-backend.svg?branch=master)](https://travis-ci.com/alairon/ws-crafter-backend)<br>
 WS Crafter is currently in its early stages. Look forward for more information and documentation in the near future.
 Here's an overview of what's currently being worked on:
 
-### Current development
-* Database tool that reads JSON files containing card data and inserts it into the database
-* A simple JSON creation tool to allow collaborators to generate JSON files in the correct format
+## Deployment
+Heroku: [![Build Status](https://travis-ci.com/alairon/ws-crafter-backend.svg?branch=heroku)](https://travis-ci.com/alairon/ws-crafter-backend)

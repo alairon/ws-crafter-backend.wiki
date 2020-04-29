@@ -2,8 +2,7 @@
 
 ### [Technical Details](Technical-Details)
 **Database**<br>
-&nbsp;&nbsp;[Documentation](Database-Documentation)<br>
-&nbsp;&nbsp;[Changelog](Database-Changelog)
+&nbsp;&nbsp;[Documentation](Database-Documentation)
 
 **API**<br>
 &nbsp;&nbsp;[Documentation](API-Documentation)
