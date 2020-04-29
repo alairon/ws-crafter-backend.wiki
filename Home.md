@@ -9,10 +9,10 @@ This wiki will cover the backend components of WS Crafter. If you are looking fo
 ![info icon](img/large-56px/info.svg) | ![gear icon](img/large-56px/tool.svg) | ![book icon](img/large-56px/book.svg)
 Information about the project | A guide to installing, configuring and running the program | Technical information behind WS Crafter
 
-## Development
+## Development Build
 Master: [![Build Status](https://travis-ci.com/alairon/ws-crafter-backend.svg?branch=master)](https://travis-ci.com/alairon/ws-crafter-backend)<br>
-WS Crafter is currently in its early stages. Look forward for more information and documentation in the near future.
-Here's an overview of what's currently being worked on:
 
-## Deployment
+## Deployment Build
 Heroku: [![Build Status](https://travis-ci.com/alairon/ws-crafter-backend.svg?branch=heroku)](https://travis-ci.com/alairon/ws-crafter-backend)
+
+The app is deployed from the heroku branch and contains unique configurations that are not suitable for local development and testing. For those builds, please use the master or other branches.
