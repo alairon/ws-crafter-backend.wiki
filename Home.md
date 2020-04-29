@@ -1,5 +1,5 @@
 ## Introduction 
-**WS Crafter** is an open source database/deck builder based on Bushiroad's card game, [Weiß (Weiss) Schwarz](https://en.ws-tcg.com/). This project is powered by [Node](https://nodejs.org), [Express.js](https://expressjs.com) and [PostgreSQL](https://www.postgresql.org/) over at [Heroku](ws-crafter-backend.herokuapp.com). Older builds of this project used [MySQL](https://www.mysql.com).
+**WS Crafter** is an open source database/deck builder based on Bushiroad's card game, [Weiß (Weiss) Schwarz](https://en.ws-tcg.com/). This project is powered by [Node](https://nodejs.org), [Express.js](https://expressjs.com) and [PostgreSQL](https://www.postgresql.org/) over at [Heroku](https://ws-crafter-backend.herokuapp.com). Older builds of this project used [MySQL](https://www.mysql.com).
 
 This wiki will cover the backend components of WS Crafter. If you are looking for documentation regarding some of the frontend, that will be made available at a later date (along with its repo).
 
